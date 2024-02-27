@@ -1,4 +1,3 @@
-# **American**
 Origin Description: Hailing from the land of opportunity, the American origin embodies a blend of unique traits and challenges reflective of modern society.
 
 ### Abilities
