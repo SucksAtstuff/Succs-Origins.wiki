@@ -1,5 +1,3 @@
-# **Realm Shaper**
-
 Origin Description: The Realm Shaper is an eldritch being with the extraordinary ability to mold the very fabric of the Minecraft realm according to their will. A mysterious and powerful force, the Realm Shaper embodies a unique connection with the ethereal energies of the world.
 
 ### **Abilities**
