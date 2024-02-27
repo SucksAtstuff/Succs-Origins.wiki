@@ -1,5 +1,3 @@
-# **The Imploder**
-
 Origin Description: The Imploder, as the name suggests, is a highly destructive force. Originating in the Nether, your powers revolve around causing chaos and destruction.
 
 ## **Abilities**
