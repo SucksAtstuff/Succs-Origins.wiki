@@ -10,6 +10,7 @@ Origin Description: Originating from the fiery depths of the Nether, the Zambeid
 
 ### **Weaknesses**
 - Fragile Body: The Zambeidium's smaller size comes at the cost of reduced health, making you vulnerable to attacks.
+  - You have 6.5 fewer hearts.
 - Hellspawn: Begin your journey in the Nether, a harsh environment filled with challenges and dangers.
 - Diminutive Stature: Your smaller-than-average size provides both advantages in mobility and drawbacks in resilience.
-  - You have 6.5 fewer hearts.
+  - You are a quarter of a block tall.
