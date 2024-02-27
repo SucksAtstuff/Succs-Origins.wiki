@@ -1,4 +1,3 @@
-# **Dragon**
 Origin Description: Born in the End, the Dragon is a majestic, yet formidable, creature with unique powers.
 
 ### **Abilities**
