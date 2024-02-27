@@ -7,7 +7,12 @@ Origin Description: The Formless entity is a master of transformation, seamlessl
   -   Human: Assume the guise of a regular person, maintaining default stats in Minecraft.
   -   Ethereal: Transform into an invisible and invulnerable state, providing the advantage of stealth but limiting movement capabilities.
   -   Pixish: Take on a shorter stature with reduced health, offering agility at the cost of durability.
+      - You have 2 less hearts.
+      - You are half a block tall.
+      - You have permanent speed 2.
   -   Titanic: Grow in size, gaining additional health to become a formidable force on the battlefield.
+      - You are 2.5 blocks tall.
+      - You have 2 extra hearts.
 
 ### **Weaknesses**
 
