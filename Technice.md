@@ -1,5 +1,3 @@
-# **Technice**
-
 Origin Description: The Technice, a master of efficiency and crafting, thrives on its ability to manipulate items and repair equipment with unparalleled skill. However, the price of its technical prowess comes with unique challenges.
 
 ### **Abilities**
