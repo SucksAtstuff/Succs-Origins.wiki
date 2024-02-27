@@ -1,5 +1,3 @@
-# **Speed Demon**
-
 Origin Description: The Speed Demon is an entity of incredible velocity and elusive prowess, dominating the terrain with supernatural speed. With the power to become intangible and a penchant for extreme velocity, the Speed Demon is a force to be reckoned with.
 
 ### **Abilities**
