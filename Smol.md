@@ -1,4 +1,3 @@
-# **Smol**
 Origin Description: The Smol excels in agility and stealth, utilizing its tiny size to navigate the world effectively.
 
 ### Abilities
