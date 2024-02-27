@@ -1,5 +1,3 @@
-# **Shrunken**
-
 Origin Description: A small and nimble creature, the Shrunken has unique abilities suited for its diminutive size.
 
 ### Abilities
