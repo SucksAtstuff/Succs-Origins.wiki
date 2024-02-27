@@ -1,5 +1,3 @@
-# **Sunborn**
-
 It is said that the Sunborn were created when pure sunlight condensed into a humanoid form. They are able to fly, as if swimming through the air, shoot balls of sunlight and in combat, they can set enemies on fire. These powers, however, are only available to them in warm climants, so they can't stand the cold, as it is also damaging to them.
 
 ### **Abilities**
